@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# 빌드 결과물
+bin/
+obj/
+Debug/
+Release/
+
+# 기타
+*.log
+*.tmp
